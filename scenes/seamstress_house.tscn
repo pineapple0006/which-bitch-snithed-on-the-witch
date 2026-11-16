@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://dohcvjsg3hvwj"]
+
+[ext_resource type="PackedScene" uid="uid://b2xovdgsbofl7" path="res://scenes/camera.tscn" id="1_2vok0"]
+[ext_resource type="Texture2D" uid="uid://ogcmdkv7eob1" path="res://assets/backgrounds/seamstress_house.png" id="1_ku43w"]
+[ext_resource type="PackedScene" uid="uid://cipxhxwxi4l0u" path="res://scenes/player_normal.tscn" id="2_lvacq"]
+[ext_resource type="PackedScene" uid="uid://3lwxfbb6d4gv" path="res://scenes/door.tscn" id="4_lvacq"]
+[ext_resource type="Texture2D" uid="uid://d2oupbo17afwl" path="res://assets/backgrounds/fabric_pickup.png" id="5_avdx2"]
+[ext_resource type="Script" uid="uid://dtrrk13bgnrbm" path="res://scripts/fabric_pickup.gd" id="5_u8a4l"]
+
+[node name="SeamstressHouse" type="Node2D" unique_id=923493692]
+
+[node name="Camera" parent="." unique_id=908297934 instance=ExtResource("1_2vok0")]
+
+[node name="PlayerNormal" parent="." unique_id=128686035 instance=ExtResource("2_lvacq")]
+position = Vector2(705, 458)
+
+[node name="SeamstressHouseSprite" type="Sprite2D" parent="." unique_id=893278974]
+texture = ExtResource("1_ku43w")
+
+[node name="SeamstressHouseCollisions" type="StaticBody2D" parent="." unique_id=275094644]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="SeamstressHouseCollisions" unique_id=1204468095]
+build_mode = 1
+polygon = PackedVector2Array(580, 404, 553, 381, 528, 326, 404, 337, 256, 345, 106, 341, 11, 331, -2, 322, -4, 286, -240, 292, -234, 452, -229, 534, 943, 534, 726, 394)
+
+[node name="Door" parent="." unique_id=89352865 instance=ExtResource("4_lvacq")]
+to_scene = "village"
+
+[node name="InteractArea" type="CollisionPolygon2D" parent="Door" unique_id=508635542]
+polygon = PackedVector2Array(734, 360, 662, 319, 498, 340, 465, 432, 517, 521, 691, 574, 1013, 565, 977, 514)
+
+[node name="ClickableArea" type="CollisionPolygon2D" parent="Door" unique_id=507195099]
+polygon = PackedVector2Array(709, 373, 717, -123, 755, -180, 825, -203, 895, -190, 934, -128, 952, -68, 939, 509)
+
+[node name="FabricPickup" type="Area2D" parent="." unique_id=443464978]
+visible = false
+script = ExtResource("5_u8a4l")
+
+[node name="FabricPickupSprite" type="Sprite2D" parent="FabricPickup" unique_id=1384184619]
+texture = ExtResource("5_avdx2")
+
+[node name="FabricPickupArea" type="CollisionPolygon2D" parent="FabricPickup" unique_id=761523399]
+polygon = PackedVector2Array(-336, 261, -349, 568, -23, 566, -64, 246)
+
+[node name="FabricClickArea" type="CollisionPolygon2D" parent="FabricPickup" unique_id=540195385]
+polygon = PackedVector2Array(-524, 189, -548, 198, -555, 239, -544, 255, -469, 264, -407, 258, -385, 252, -381, 197, -391, 191)
+
+[connection signal="body_entered" from="FabricPickup" to="FabricPickup" method="_on_body_entered"]
+[connection signal="body_exited" from="FabricPickup" to="FabricPickup" method="_on_body_exited"]
+[connection signal="mouse_entered" from="FabricPickup" to="FabricPickup" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="FabricPickup" to="FabricPickup" method="_on_mouse_exited"]

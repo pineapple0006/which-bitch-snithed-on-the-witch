@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://cipxhxwxi4l0u"]
+
+[ext_resource type="Script" uid="uid://dby0vq12kul3f" path="res://scripts/player_normal.gd" id="1_8kvlp"]
+[ext_resource type="Texture2D" uid="uid://ca80ctnan1had" path="res://assets/characters/witch.png" id="2_8kvlp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n7sec"]
+atlas = ExtResource("2_8kvlp")
+region = Rect2(640, 0, 640, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1aq4p"]
+atlas = ExtResource("2_8kvlp")
+region = Rect2(1280, 0, 640, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3xsih"]
+atlas = ExtResource("2_8kvlp")
+region = Rect2(640, 0, 640, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wp6iq"]
+atlas = ExtResource("2_8kvlp")
+region = Rect2(0, 0, 640, 1080)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7b4u"]
+atlas = ExtResource("2_8kvlp")
+region = Rect2(640, 0, 640, 1080)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_078ji"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n7sec")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1aq4p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3xsih")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wp6iq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7b4u")
+}],
+"loop": 1,
+"name": &"walking",
+"speed": 4.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8kvlp"]
+height = 132.0
+
+[node name="PlayerNormal" type="CharacterBody2D" unique_id=128686035]
+z_index = 10
+z_as_relative = false
+script = ExtResource("1_8kvlp")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1961885613]
+position = Vector2(0, -221)
+scale = Vector2(0.43812203, 0.43812203)
+sprite_frames = SubResource("SpriteFrames_078ji")
+animation = &"walking"
+
+[node name="PlayerNormalCollision" type="CollisionShape2D" parent="." unique_id=436869245]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_8kvlp")

@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://cy8wei0gqwjci"]
+
+[ext_resource type="Texture2D" uid="uid://dkiu6p7cv5lib" path="res://assets/backgrounds/splash.png" id="1_e2o6t"]
+[ext_resource type="Script" uid="uid://bsy3437ep7u65" path="res://scripts/game.gd" id="1_eow3j"]
+[ext_resource type="Script" uid="uid://cjknmdny2vpmj" path="res://scripts/splash.gd" id="2_feb5d"]
+[ext_resource type="Script" uid="uid://d0dclpwhgsfcu" path="res://scripts/start_button.gd" id="3_fc0e3"]
+[ext_resource type="Script" uid="uid://7kqd4phpj0a8" path="res://scripts/credits_button.gd" id="4_7jktm"]
+[ext_resource type="Script" uid="uid://ho6fanlttp7k" path="res://scripts/close_credits_button.gd" id="5_7jktm"]
+[ext_resource type="Texture2D" uid="uid://cb8cxudo6ogc" path="res://assets/backgrounds/credits.png" id="6_eow3j"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_fc0e3"]
+radius = 74.0
+height = 408.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_j5wjh"]
+radius = 52.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_078ji"]
+radius = 80.0
+height = 506.0
+
+[node name="Game" type="Node" unique_id=1663664725]
+script = ExtResource("1_eow3j")
+
+[node name="Splash" type="Sprite2D" parent="." unique_id=1885318814]
+z_index = 1000
+texture = ExtResource("1_e2o6t")
+script = ExtResource("2_feb5d")
+
+[node name="StartButton" type="Area2D" parent="Splash" unique_id=1935580591 node_paths=PackedStringArray("splash", "game")]
+script = ExtResource("3_fc0e3")
+splash = NodePath("..")
+game = NodePath("../..")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Splash/StartButton" unique_id=1734584213]
+position = Vector2(14, 146)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_fc0e3")
+
+[node name="CreditsButton" type="Area2D" parent="Splash" unique_id=111876635]
+script = ExtResource("4_7jktm")
+
+[node name="CreditsSprite" type="Sprite2D" parent="Splash/CreditsButton" unique_id=2029639863]
+visible = false
+texture = ExtResource("6_eow3j")
+
+[node name="CloseCreditsButton" type="Area2D" parent="Splash/CreditsButton/CreditsSprite" unique_id=89668031 node_paths=PackedStringArray("credits_sprite")]
+script = ExtResource("5_7jktm")
+credits_sprite = NodePath("..")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Splash/CreditsButton/CreditsSprite/CloseCreditsButton" unique_id=1484402125]
+position = Vector2(877, -456)
+shape = SubResource("CircleShape2D_j5wjh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Splash/CreditsButton" unique_id=265280483]
+position = Vector2(6, 307)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_078ji")
+
+[connection signal="mouse_entered" from="Splash/StartButton" to="Splash/StartButton" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Splash/StartButton" to="Splash/StartButton" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Splash/CreditsButton" to="Splash/CreditsButton" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Splash/CreditsButton" to="Splash/CreditsButton" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Splash/CreditsButton/CreditsSprite/CloseCreditsButton" to="Splash/CreditsButton/CreditsSprite/CloseCreditsButton" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Splash/CreditsButton/CreditsSprite/CloseCreditsButton" to="Splash/CreditsButton/CreditsSprite/CloseCreditsButton" method="_on_mouse_exited"]

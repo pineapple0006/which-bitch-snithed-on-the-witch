@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dkobghseir8jm"]
+
+[ext_resource type="Script" uid="uid://35vt4ui80a6v" path="res://scripts/dialogue_box.gd" id="1_rc1id"]
+[ext_resource type="Texture2D" uid="uid://dak5x60lc8akb" path="res://assets/backgrounds/dialogue_box.png" id="2_fu8b5"]
+[ext_resource type="AudioStream" uid="uid://b5kmq7ilbsqaa" path="res://assets/generic text.mp3" id="3_tm68y"]
+
+[node name="DialogueBox" type="Control" unique_id=404990329]
+z_index = 1000
+z_as_relative = false
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_rc1id")
+
+[node name="ColorRect" type="Sprite2D" parent="." unique_id=965362455]
+texture = ExtResource("2_fu8b5")
+
+[node name="Label" type="Label" parent="ColorRect" unique_id=552511185]
+offset_left = -770.0
+offset_top = 190.0
+offset_right = 770.0
+offset_bottom = 468.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 42
+text = "The Fitnessgram Pacer Test is a multistage aerobic capacity test, that progressively gets more difficult as it continues."
+autowrap_mode = 3
+
+[node name="Person" type="Sprite2D" parent="." unique_id=1560627781]
+z_index = -1
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1930133952]
+stream = ExtResource("3_tm68y")

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bcsljo4flnb3y"]
+
+[ext_resource type="Script" uid="uid://dg623qys18401" path="res://scripts/game_manager.gd" id="1_smx3j"]
+[ext_resource type="PackedScene" uid="uid://b2xovdgsbofl7" path="res://scenes/camera.tscn" id="2_smx3j"]
+
+[node name="GameManager" type="Node2D" unique_id=1731707089]
+script = ExtResource("1_smx3j")
+
+[node name="Camera" parent="." unique_id=908297934 instance=ExtResource("2_smx3j")]

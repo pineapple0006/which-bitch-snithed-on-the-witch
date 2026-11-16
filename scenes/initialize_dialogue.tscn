@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dxb0mpnxb06s0"]
+
+[ext_resource type="Script" uid="uid://c8p435hh2i5t5" path="res://scripts/initialize_dialogue.gd" id="1_geisl"]
+
+[node name="InitializeDialogue" type="Area2D" unique_id=426983449]
+script = ExtResource("1_geisl")
+character = null
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

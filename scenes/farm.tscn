@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://g4kgg077e1n6"]
+
+[ext_resource type="PackedScene" uid="uid://b2xovdgsbofl7" path="res://scenes/camera.tscn" id="1_kjpqf"]
+[ext_resource type="Texture2D" uid="uid://bwfxyr5ij3sqr" path="res://assets/backgrounds/farm.png" id="2_jjgid"]
+[ext_resource type="PackedScene" uid="uid://dn7xq35o4i5wu" path="res://scenes/change_scene.tscn" id="3_k3ns2"]
+[ext_resource type="Texture2D" uid="uid://cagwoqcn7vigw" path="res://assets/arrow_left.png" id="4_7byxm"]
+[ext_resource type="Script" uid="uid://crx2lh3ovn8vx" path="res://scripts/needle_pickup.gd" id="5_5q3ck"]
+[ext_resource type="Texture2D" uid="uid://dt5dmq6yamd0v" path="res://assets/backgrounds/voodoo/steps/needle and thread.png" id="6_5q3ck"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_078ji"]
+size = Vector2(252, 144)
+
+[node name="Farm" type="Node2D" unique_id=315975834]
+
+[node name="FarmSprite" type="Sprite2D" parent="." unique_id=1213061425]
+texture = ExtResource("2_jjgid")
+
+[node name="Camera" parent="." unique_id=908297934 instance=ExtResource("1_kjpqf")]
+
+[node name="ChangeScene" parent="." unique_id=1177817461 instance=ExtResource("3_k3ns2")]
+position = Vector2(-799, -432)
+to_scene = "village"
+
+[node name="BackCollision" type="CollisionShape2D" parent="ChangeScene" unique_id=1786437695]
+shape = SubResource("RectangleShape2D_078ji")
+
+[node name="ArrowLeft" type="Sprite2D" parent="ChangeScene" unique_id=1033466843]
+scale = Vector2(0.12932846, 0.12932846)
+texture = ExtResource("4_7byxm")
+
+[node name="NeedlePickup" type="Area2D" parent="." unique_id=2121704634]
+script = ExtResource("5_5q3ck")
+
+[node name="FabricPickupSprite" type="Sprite2D" parent="NeedlePickup" unique_id=1206718699]
+position = Vector2(-535.00006, -312.00003)
+scale = Vector2(0.5152247, 0.5152247)
+texture = ExtResource("6_5q3ck")
+
+[node name="FabricClickArea" type="CollisionPolygon2D" parent="NeedlePickup" unique_id=683463589]
+polygon = PackedVector2Array(-292, 369, -62, 346, 92, 300, 94, 169, 51, -84, -47, -228, -172, -337, -278, -359, -409, -307, -517, -225, -591, -109, -628, -32, -652, 90, -673, 239, -665, 306, -524, 354)
+
+[connection signal="mouse_entered" from="NeedlePickup" to="NeedlePickup" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="NeedlePickup" to="NeedlePickup" method="_on_mouse_exited"]

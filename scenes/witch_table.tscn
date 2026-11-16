@@ -1,0 +1,128 @@
+[gd_scene format=3 uid="uid://cdmucy0e8b832"]
+
+[ext_resource type="Script" uid="uid://de5x8cp5uy36n" path="res://scripts/witch_table.gd" id="1_4q8bf"]
+[ext_resource type="Texture2D" uid="uid://cbo1kiu8x2lve" path="res://assets/backgrounds/witch_table.png" id="1_o8tdo"]
+[ext_resource type="Script" uid="uid://ciiwytpu548l" path="res://scripts/to_house_button.gd" id="1_wk6io"]
+[ext_resource type="Texture2D" uid="uid://cagwoqcn7vigw" path="res://assets/arrow_left.png" id="2_v8no5"]
+[ext_resource type="Texture2D" uid="uid://dsst33t6830p0" path="res://assets/backgrounds/voodoo/poster.png" id="5_4q8bf"]
+[ext_resource type="Script" uid="uid://b0inevwqicgdh" path="res://scripts/voodoo_guide.gd" id="5_d6tmg"]
+[ext_resource type="Script" uid="uid://dgsho7wj6tlku" path="res://scripts/close_guide.gd" id="7_4scu5"]
+[ext_resource type="Texture2D" uid="uid://car5urdf7uw22" path="res://assets/backgrounds/voodoo/poster_portraits.png" id="8_yttnt"]
+[ext_resource type="Script" uid="uid://b8sr0rbdu2kna" path="res://scripts/choose_character.gd" id="9_114fx"]
+[ext_resource type="Script" uid="uid://d1hekdhy46pmu" path="res://scripts/choose_character_sprite.gd" id="9_df50j"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_078ji"]
+size = Vector2(128, 72)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_078ji"]
+radius = 38.118237
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4scu5"]
+radius = 188.00266
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_114fx"]
+radius = 188.00266
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_df50j"]
+radius = 188.00266
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_f347w"]
+radius = 188.00266
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ylbdr"]
+size = Vector2(438, 532)
+
+[node name="WitchTable" type="Node2D" unique_id=723447819]
+z_index = 99
+z_as_relative = false
+script = ExtResource("1_4q8bf")
+
+[node name="TableSprite" type="Sprite2D" parent="." unique_id=1128605374]
+texture = ExtResource("1_o8tdo")
+
+[node name="BackButton" type="Area2D" parent="." unique_id=549787082]
+position = Vector2(-820, -461)
+script = ExtResource("1_wk6io")
+
+[node name="ClickableArea" type="CollisionShape2D" parent="BackButton" unique_id=109608288]
+scale = Vector2(1.709898, 1.709898)
+shape = SubResource("RectangleShape2D_078ji")
+
+[node name="ArrowSprite" type="Sprite2D" parent="BackButton" unique_id=381177929]
+scale = Vector2(0.113482274, 0.113482274)
+texture = ExtResource("2_v8no5")
+
+[node name="VoodooGuide" type="Area2D" parent="." unique_id=891713423]
+script = ExtResource("5_d6tmg")
+
+[node name="VoodooGuideSprite" type="Sprite2D" parent="VoodooGuide" unique_id=1197850530]
+visible = false
+texture = ExtResource("5_4q8bf")
+
+[node name="CloseGuide" type="Area2D" parent="VoodooGuide/VoodooGuideSprite" unique_id=611971319 node_paths=PackedStringArray("voodoo_guide_collision", "voodoo_guide_sprite")]
+script = ExtResource("7_4scu5")
+voodoo_guide_collision = NodePath("../../CollisionShape2D")
+voodoo_guide_sprite = NodePath("..")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VoodooGuide/VoodooGuideSprite/CloseGuide" unique_id=1723235815]
+position = Vector2(366, -477)
+shape = SubResource("CircleShape2D_078ji")
+
+[node name="ChooseCharacterSprite" type="Sprite2D" parent="VoodooGuide/VoodooGuideSprite" unique_id=859897731]
+visible = false
+texture = ExtResource("8_yttnt")
+script = ExtResource("9_df50j")
+
+[node name="ChooseCharacter1" type="Area2D" parent="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite" unique_id=193173045]
+script = ExtResource("9_114fx")
+person = "patty"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter1" unique_id=1342353731]
+position = Vector2(-596, -207)
+shape = SubResource("CircleShape2D_4scu5")
+
+[node name="ChooseCharacter2" type="Area2D" parent="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite" unique_id=1809772004]
+position = Vector2(0, 415)
+script = ExtResource("9_114fx")
+person = "smith"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter2" unique_id=1007355153]
+position = Vector2(-596, -207)
+shape = SubResource("CircleShape2D_114fx")
+
+[node name="ChooseCharacter3" type="Area2D" parent="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite" unique_id=372690591]
+position = Vector2(1192, 0)
+script = ExtResource("9_114fx")
+person = "sawyer"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter3" unique_id=1041485069]
+position = Vector2(-596, -207)
+shape = SubResource("CircleShape2D_df50j")
+
+[node name="ChooseCharacter4" type="Area2D" parent="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite" unique_id=1709136619]
+position = Vector2(1192, 415)
+script = ExtResource("9_114fx")
+person = "regina"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter4" unique_id=2063918593]
+position = Vector2(-596, -207)
+shape = SubResource("CircleShape2D_f347w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VoodooGuide" unique_id=1251292374]
+position = Vector2(271, -315)
+shape = SubResource("RectangleShape2D_ylbdr")
+
+[connection signal="mouse_entered" from="BackButton" to="BackButton" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="BackButton" to="BackButton" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="VoodooGuide" to="VoodooGuide" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="VoodooGuide" to="VoodooGuide" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="VoodooGuide/VoodooGuideSprite/CloseGuide" to="VoodooGuide/VoodooGuideSprite/CloseGuide" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="VoodooGuide/VoodooGuideSprite/CloseGuide" to="VoodooGuide/VoodooGuideSprite/CloseGuide" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter1" to="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter1" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter1" to="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter1" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter2" to="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter2" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter2" to="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter2" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter3" to="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter3" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter3" to="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter3" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter4" to="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter4" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter4" to="VoodooGuide/VoodooGuideSprite/ChooseCharacterSprite/ChooseCharacter4" method="_on_mouse_exited"]

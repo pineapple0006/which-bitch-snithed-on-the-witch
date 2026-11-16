@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dn7xq35o4i5wu"]
+
+[ext_resource type="Script" uid="uid://4bejo6jv4tmm" path="res://scripts/change_scene.gd" id="1_0r7cv"]
+
+[node name="ChangeScene" type="Area2D" unique_id=1177817461]
+script = ExtResource("1_0r7cv")
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

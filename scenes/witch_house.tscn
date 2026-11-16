@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://ddrsf12xhhxj8"]
+
+[ext_resource type="Texture2D" uid="uid://dqsl2cnx1cylr" path="res://assets/backgrounds/witch_house.png" id="1_uk7tc"]
+[ext_resource type="Script" uid="uid://bkuvn2qw5l514" path="res://scripts/to_table.gd" id="2_uk7tc"]
+[ext_resource type="PackedScene" uid="uid://cipxhxwxi4l0u" path="res://scenes/player_normal.tscn" id="3_5u15t"]
+[ext_resource type="PackedScene" uid="uid://3lwxfbb6d4gv" path="res://scenes/door.tscn" id="4_7lo7u"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_078ji"]
+size = Vector2(379, 236)
+
+[node name="WitchHouse" type="Node2D" unique_id=1962437935]
+
+[node name="WitchHouseSprite" type="Sprite2D" parent="." unique_id=343843969]
+texture = ExtResource("1_uk7tc")
+
+[node name="WitchHouseCollisions" type="StaticBody2D" parent="." unique_id=555371698]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="WitchHouseCollisions" unique_id=2046632269]
+build_mode = 1
+polygon = PackedVector2Array(-668, 322, -554, 321, -445, 327, -394, 352, -339, 346, -314, 326, -211, 324, -216, 282, -18, 282, 4, 343, 564, 319, 825, 531, -927, 525)
+
+[node name="Table" type="Area2D" parent="." unique_id=2045490517]
+position = Vector2(-389, 200)
+script = ExtResource("2_uk7tc")
+
+[node name="ClickableArea" type="CollisionShape2D" parent="Table" unique_id=1688601042]
+position = Vector2(-14.5, 4)
+shape = SubResource("RectangleShape2D_078ji")
+
+[node name="InteractArea" type="CollisionPolygon2D" parent="Table" unique_id=2009587977]
+position = Vector2(-29, 8)
+polygon = PackedVector2Array(-212, 112, -206, 179, -148, 235, 21, 240, 171, 219, 230, 158, 264, 99, 264, 66, 194, 63, -166, 62)
+
+[node name="PlayerNormal" parent="." unique_id=128686035 instance=ExtResource("3_5u15t")]
+position = Vector2(127, 389)
+
+[node name="Door" parent="." unique_id=89352865 instance=ExtResource("4_7lo7u")]
+to_scene = "village"
+
+[node name="InteractArea" type="CollisionPolygon2D" parent="Door" unique_id=157883698]
+position = Vector2(772, 438)
+polygon = PackedVector2Array(-219, -145, -331, -87, -305, 29, -200, 120, -69, 131, 197, 129)
+
+[node name="ClickableArea" type="CollisionPolygon2D" parent="Door" unique_id=423686556]
+position = Vector2(772, 438)
+polygon = PackedVector2Array(-82, -584, -139, -50, 82, 122, 142, 122, 140, -733)
+
+[connection signal="body_entered" from="Table" to="Table" method="_on_body_entered"]
+[connection signal="body_exited" from="Table" to="Table" method="_on_body_exited"]
+[connection signal="mouse_entered" from="Table" to="Table" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Table" to="Table" method="_on_mouse_exited"]

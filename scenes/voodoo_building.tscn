@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://0ger0desgjrf"]
+
+[ext_resource type="Script" uid="uid://dgstw83vsrqhb" path="res://scripts/voodoo_building.gd" id="1_1wj08"]
+[ext_resource type="VideoStream" uid="uid://c7t5vqx84t354" path="res://assets/won_video.ogv" id="2_7fsxx"]
+[ext_resource type="Texture2D" uid="uid://1gbgdu802ng0" path="res://assets/backgrounds/white.png" id="2_48ldh"]
+[ext_resource type="PackedScene" uid="uid://30p1xo2sdh4l" path="res://scenes/draggable_node.tscn" id="3_7y06g"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_078ji"]
+radius = 151.05296
+
+[node name="VoodooBuilding" type="Node2D" unique_id=2047488052]
+script = ExtResource("1_1wj08")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=551627067]
+visible = false
+z_index = 4096
+offset_left = -960.0
+offset_top = -540.0
+offset_right = 960.0
+offset_bottom = 540.0
+stream = ExtResource("2_7fsxx")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1706328219]
+
+[node name="Step" type="Sprite2D" parent="." unique_id=2008235915]
+
+[node name="Background" type="Sprite2D" parent="." unique_id=425643852]
+z_index = -10
+texture = ExtResource("2_48ldh")
+
+[node name="Posession" parent="." unique_id=1070014369 node_paths=PackedStringArray("voodoo_building") instance=ExtResource("3_7y06g")]
+visible = false
+position = Vector2(-485, 375)
+voodoo_building = NodePath("..")
+
+[node name="PosessionSprite" type="Sprite2D" parent="Posession" unique_id=1201463618]
+scale = Vector2(0.18373933, 0.18373933)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Posession" unique_id=127518402]
+shape = SubResource("CircleShape2D_078ji")
+
+[connection signal="finished" from="VideoStreamPlayer" to="." method="_on_video_stream_player_finished"]

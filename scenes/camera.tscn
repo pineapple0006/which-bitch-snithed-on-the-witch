@@ -1,0 +1,490 @@
+[gd_scene format=3 uid="uid://b2xovdgsbofl7"]
+
+[sub_resource type="Animation" id="Animation_g2els"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("LoadingScreen/ColorRect1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-2880, -540)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("LoadingScreen/ColorRect2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-2880, -540)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("LoadingScreen/ColorRect3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-2880, -324)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("LoadingScreen/ColorRect4:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-2880, -324.4308)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("LoadingScreen/ColorRect5:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-2880, -108)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("LoadingScreen/ColorRect6:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-2880, -108.05524)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("LoadingScreen/ColorRect7:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-2880, 108)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("LoadingScreen/ColorRect8:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-2880, 107.01831)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("LoadingScreen/ColorRect9:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-2880, 324)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("LoadingScreen/ColorRect10:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-2880, 323.21997)]
+}
+
+[sub_resource type="Animation" id="Animation_qhqgy"]
+resource_name = "cover"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("LoadingScreen/ColorRect1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector2(-2880, -540), Vector2(-960, -540)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("LoadingScreen/ColorRect2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector2(-2880, -540), Vector2(960, -540)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("LoadingScreen/ColorRect3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector2(-2880, -324), Vector2(-960, -324)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("LoadingScreen/ColorRect4:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector2(-2880, -324.4308), Vector2(960, -324.4308)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("LoadingScreen/ColorRect5:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector2(-2880, -108), Vector2(-960, -108)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("LoadingScreen/ColorRect6:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector2(-2880, -108.05524), Vector2(960, -108.05524)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("LoadingScreen/ColorRect7:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector2(-2880, 108), Vector2(-960, 108)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("LoadingScreen/ColorRect8:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector2(-2880, 107.01831), Vector2(960, 107.01831)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("LoadingScreen/ColorRect9:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector2(-2880, 324), Vector2(-960, 324)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("LoadingScreen/ColorRect10:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.3, 0.3),
+"update": 0,
+"values": [Vector2(-2880, 323.21997), Vector2(960, 323.21997)]
+}
+
+[sub_resource type="Animation" id="Animation_dqkch"]
+resource_name = "uncover"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("LoadingScreen/ColorRect1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.6, 0.3),
+"update": 0,
+"values": [Vector2(-960, -540), Vector2(960, -540)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("LoadingScreen/ColorRect2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.6, 0.3),
+"update": 0,
+"values": [Vector2(960, -540), Vector2(4800, -540)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("LoadingScreen/ColorRect3:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.6, 0.3),
+"update": 0,
+"values": [Vector2(-960, -324), Vector2(960, -324)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("LoadingScreen/ColorRect4:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.6, 0.3),
+"update": 0,
+"values": [Vector2(960, -324.4308), Vector2(4800, -324.4308)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("LoadingScreen/ColorRect5:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.6, 0.3),
+"update": 0,
+"values": [Vector2(-960, -108), Vector2(960, -108)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("LoadingScreen/ColorRect6:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.6, 0.3),
+"update": 0,
+"values": [Vector2(960, -108.05524), Vector2(4800, -108.05524)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("LoadingScreen/ColorRect7:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.6, 0.3),
+"update": 0,
+"values": [Vector2(-960, 108), Vector2(960, 108)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("LoadingScreen/ColorRect8:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.6, 0.3),
+"update": 0,
+"values": [Vector2(960, 107.01831), Vector2(4800, 107.01831)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("LoadingScreen/ColorRect9:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.6, 0.3),
+"update": 0,
+"values": [Vector2(-960, 324), Vector2(960, 324)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("LoadingScreen/ColorRect10:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(0.6, 0.3),
+"update": 0,
+"values": [Vector2(960, 323.21997), Vector2(4800, 323.21997)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qawlr"]
+_data = {
+&"RESET": SubResource("Animation_g2els"),
+&"cover": SubResource("Animation_qhqgy"),
+&"uncover": SubResource("Animation_dqkch")
+}
+
+[node name="Camera" type="Camera2D" unique_id=392206887]
+
+[node name="LoadingScreen" type="Control" parent="." unique_id=1319764196]
+z_index = 999
+z_as_relative = false
+layout_mode = 3
+anchors_preset = 0
+
+[node name="LoadingScreenAnimationPlayer" type="AnimationPlayer" parent="LoadingScreen" unique_id=1261643031]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_qawlr")
+
+[node name="ColorRect1" type="ColorRect" parent="LoadingScreen" unique_id=340681540]
+layout_mode = 0
+offset_left = -2880.0
+offset_top = -540.0
+offset_right = -959.9995
+offset_bottom = -432.0
+color = Color(0.12591085, 0.12591085, 0.12591082, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect2" type="ColorRect" parent="LoadingScreen" unique_id=253395797]
+layout_mode = 0
+offset_left = -2880.0
+offset_top = -540.0
+offset_right = -960.0039
+offset_bottom = -432.0
+rotation = -3.1415927
+pivot_offset = Vector2(-6.1035156e-05, 108)
+color = Color(0.33809972, 0.3380997, 0.33809966, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect3" type="ColorRect" parent="LoadingScreen" unique_id=1500228707]
+layout_mode = 0
+offset_left = -2880.0
+offset_top = -324.0
+offset_right = -959.9995
+offset_bottom = -216.0
+color = Color(0.12591085, 0.12591085, 0.12591082, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect4" type="ColorRect" parent="LoadingScreen" unique_id=1175201465]
+layout_mode = 0
+offset_left = -2880.0
+offset_top = -324.4308
+offset_right = -960.0039
+offset_bottom = -216.43079
+rotation = -3.1415927
+pivot_offset = Vector2(0.122924805, 108.2154)
+color = Color(0.33809972, 0.3380997, 0.33809966, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect5" type="ColorRect" parent="LoadingScreen" unique_id=1560960546]
+layout_mode = 0
+offset_left = -2880.0
+offset_top = -108.0
+offset_right = -959.9995
+color = Color(0.12591085, 0.12591085, 0.12591082, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect6" type="ColorRect" parent="LoadingScreen" unique_id=1711795329]
+layout_mode = 0
+offset_left = -2880.0
+offset_top = -108.05524
+offset_right = -960.00244
+offset_bottom = -0.055236816
+rotation = -3.1415927
+pivot_offset = Vector2(0.27752686, 108.027664)
+color = Color(0.33809972, 0.3380997, 0.33809966, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect7" type="ColorRect" parent="LoadingScreen" unique_id=441043976]
+layout_mode = 0
+offset_left = -2880.0
+offset_top = 108.0
+offset_right = -959.9995
+offset_bottom = 216.0
+color = Color(0.12591085, 0.12591085, 0.12591082, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect8" type="ColorRect" parent="LoadingScreen" unique_id=2057943669]
+layout_mode = 0
+offset_left = -2880.0
+offset_top = 107.01831
+offset_right = -960.0039
+offset_bottom = 215.01831
+rotation = -3.1415927
+pivot_offset = Vector2(0.080566406, 108.49086)
+color = Color(0.33809972, 0.3380997, 0.33809966, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect9" type="ColorRect" parent="LoadingScreen" unique_id=188707296]
+layout_mode = 0
+offset_left = -2880.0
+offset_top = 324.0
+offset_right = -959.9995
+offset_bottom = 432.0
+color = Color(0.12591085, 0.12591085, 0.12591082, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect10" type="ColorRect" parent="LoadingScreen" unique_id=1851720440]
+layout_mode = 0
+offset_left = -2880.0
+offset_top = 323.21997
+offset_right = -960.0
+offset_bottom = 431.21997
+rotation = -3.1415927
+pivot_offset = Vector2(0.026062012, 108.389984)
+color = Color(0.33809972, 0.3380997, 0.33809966, 1)
+metadata/_edit_use_anchors_ = true
